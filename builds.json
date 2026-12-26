@@ -1,8 +1,12 @@
 {
   "versions": {
+    "1.0.1p": {
+      "sha": "c1cf4b2d539fc255b2924bbd682612d90c1fd1db",
+      "published": "2026-12-26T14:29:27-05:00"
+    },
     "1.0.0p": {
-      "sha": "027f64eb37afff3d8bff87c1c3b217e0a5b95ec3",
-      "published": "2026-12-25T21:15:58-05:00"
+      "sha": "fbee82556557de4432e3348e822a0375be208bf2",
+      "published": "2026-12-25T21:15:53-05:00"
     },
     "2.0.4b": {
       "sha": "fd35d78548d950d933f97d1ec5f589a151efd989",
