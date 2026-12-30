@@ -1,5 +1,9 @@
 {
   "versions": {
+    "1.2.0p": {
+      "sha": "55328f4f39ff9f4eebd4ccf4733c9a4f010655bf",
+      "published": "2026-12-30T17:43:34-05:00"
+    },
     "1.1.9p": {
       "sha": "016d6631a1c615c6b3f4ac3d310cc82c0e9ee0ed",
       "published": "2026-12-30T14:18:47-05:00"
